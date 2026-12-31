@@ -14,7 +14,7 @@ Ein sauber strukturierter und ressourcenschonender Discord-Bot, der deine Commun
 ## 🛠️ Voraussetzungen
 
 Bevor du den Bot startest, benötigst du Folgendes:
-* **Node.js** (Version 16.9.0 oder neuer)
+* **Node.js** (Version 18 oder neuer)
 * Einen **Discord Bot** (mit aktiviertem *Presence Intent* und *Server Members Intent* im Developer Portal)
 * Eine **Twitch-App** im Twitch Developer Portal (für Client ID & Secret)
 
